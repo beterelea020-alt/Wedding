@@ -37,7 +37,7 @@ Keep this structure in the repository root:
   api/
     supabase-config.js
   supabase_setup_voice_competition.sql
-  README_VERCEL_SUPABASE.txt
+  README.txt
 
 Do not move the api folder inside another folder. Vercel automatically deploys files inside the root api directory as Functions.
 
